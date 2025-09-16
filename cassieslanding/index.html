@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cassie's Landing | Luxury Townhomes in Bothell, WA</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-color: #013C61;
+            --secondary-color: #7F9BA6;
+            --accent-color: #C29D2C;
+            --neutral-light: #F5F5F5;
+            --neutral-dark: #333333;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Raleway', sans-serif;
+            line-height: 1.6;
+            color: var(--neutral-dark);
+            background-color: var(--neutral-light);
+        }
+
+        .font-display {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Navigation */
+        .navbar {
+            background: linear-gradient(135deg, var(--primary-color), rgba(1, 60, 97, 0.9));
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 20px rgba(1, 60, 97, 0.1);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: white !important;
+        }
+
+        .navbar-nav .nav-link {
+            color: rgba(255, 255, 255, 0.9) !important;
+            font-weight: 500;
+            margin: 0 0.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: var(--accent-color) !important;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline-light {
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+            font-weight: 600;
+            padding: 0.5rem 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .btn-outline-light:hover {
+            background-color: var(--accent-color);
+            border-color: var(--accent-color);
+            color: var(--primary-color);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(194, 157, 44, 0.3);
+        }
+
+        /* Hero Section - 2 Column Layout */
+        .hero-section {
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            padding: 120px 0 80px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-text {
+            padding-right: 2rem;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 2rem;
+            font-weight: 300;
+        }
+
+        .hero-description {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 3rem;
+            line-height: 1.7;
+        }
+
+        .hero-video {
+            position: relative;
+            height: 60vh;
+            overflow: hidden;
+            border-radius: 10px 0 0 10px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .vimeo-wrapper {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .vimeo-wrapper iframe {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--accent-color), #d4a832);
+            border: none;
+            color: var(--primary-color);
+            font-weight: 600;
+            padding: 1rem 2rem;
+            font-size: 1.1rem;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(194, 157, 44, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(194, 157, 44, 0.4);
+            background: linear-gradient(135deg, #d4a832, var(--accent-color));
+        }
+
+        .btn-secondary {
+            background: transparent;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            color: white;
+            font-weight: 600;
+            padding: 1rem 2rem;
+            font-size: 1.1rem;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+            transform: translateY(-3px);
+        }
+
+        /* Features Section */
+        .features-section {
+            padding: 100px 0;
+            background: white;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: var(--secondary-color);
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .feature-card {
+            background: white;
+            border-radius: 20px;
+            padding: 3rem 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(127, 155, 166, 0.1);
+            height: 100%;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(1, 60, 97, 0.1);
+            border-color: var(--accent-color);
+        }
+
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--accent-color), #d4a832);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 2rem;
+            font-size: 2rem;
+            color: var(--primary-color);
+        }
+
+        .feature-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .feature-description {
+            color: var(--secondary-color);
+            line-height: 1.7;
+        }
+
+        /* Homes Section */
+        .homes-section {
+            padding: 100px 0;
+            background: var(--neutral-light);
+        }
+
+        .home-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            border: none;
+            box-shadow: 0 10px 30px rgba(1, 60, 97, 0.1);
+        }
+
+        .home-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(1, 60, 97, 0.15);
+        }
+
+        .home-card img {
+            height: 250px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .home-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .home-card .card-body {
+            padding: 2rem;
+        }
+
+        .home-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .home-specs {
+            color: var(--secondary-color);
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        .home-price {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--accent-color);
+        }
+
+        .badge {
+            background: var(--accent-color) !important;
+            color: var(--primary-color) !important;
+            font-weight: 600;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+        }
+
+        /* Neighborhood Section */
+        .neighborhood-section {
+            padding: 100px 0;
+            background: white;
+        }
+
+        .neighborhood-feature {
+            display: flex;
+            align-items: center;
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--neutral-light);
+            border-radius: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .neighborhood-feature:hover {
+            transform: translateX(10px);
+            background: rgba(194, 157, 44, 0.1);
+        }
+
+        .neighborhood-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 1.5rem;
+            color: white;
+            font-size: 1.5rem;
+        }
+
+        /* Gallery Section */
+        .gallery-section {
+            padding: 100px 0;
+            background: var(--neutral-light);
+        }
+
+        .gallery-item {
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(1, 60, 97, 0.1);
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(1, 60, 97, 0.2);
+        }
+
+        .gallery-item img {
+            height: 300px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Contact Section */
+        .contact-section {
+            padding: 100px 0;
+            background: white;
+        }
+
+        .contact-info {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            border-radius: 20px;
+            padding: 3rem;
+            color: white;
+            height: 100%;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--accent-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 1rem;
+            color: var(--primary-color);
+            font-size: 1.2rem;
+        }
+
+        .form-control {
+            border: 2px solid rgba(127, 155, 166, 0.2);
+            border-radius: 10px;
+            padding: 1rem;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-control:focus {
+            border-color: var(--accent-color);
+            box-shadow: 0 0 0 0.2rem rgba(194, 157, 44, 0.25);
+        }
+
+        .form-label {
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--primary-color);
+            color: white;
+            padding: 60px 0 30px;
+        }
+
+        .footer-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: var(--accent-color);
+        }
+
+        .footer a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer a:hover {
+            color: var(--accent-color);
+        }
+
+        .social-links a {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            margin-right: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--accent-color);
+            color: var(--primary-color);
+            transform: translateY(-3px);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+
+            .hero-video {
+                height: 70vh;
+                border-radius: 15px;
+                margin-top: 2rem;
+            }
+
+            .hero-text {
+                padding-right: 0;
+                text-align: center;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .animate-delay-1 {
+            animation-delay: 0.2s;
+        }
+
+        .animate-delay-2 {
+            animation-delay: 0.4s;
+        }
+
+        .animate-delay-3 {
+            animation-delay: 0.6s;
+        }
+
+        /* Added styles for new sections */
+        .floor-plans-section {
+            padding: 100px 0;
+            background: var(--neutral-light);
+        }
+
+        .floor-plan-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(1, 60, 97, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .floor-plan-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .interior-showcase {
+            margin-top: 2rem;
+        }
+
+        .amenities-section {
+            margin-top: 4rem;
+            padding-top: 4rem;
+            border-top: 1px solid rgba(127, 155, 166, 0.2);
+        }
+
+        .amenity-category {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(1, 60, 97, 0.08);
+            height: 100%;
+        }
+
+        .amenity-title {
+            color: var(--primary-color);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .amenity-category ul li {
+            padding: 0.25rem 0;
+            color: var(--neutral-dark);
+        }
+
+        .financing-section {
+            padding: 100px 0;
+            background: linear-gradient(135deg, var(--primary-color), rgba(1, 60, 97, 0.9));
+            color: white;
+        }
+
+        .financing-section .section-title,
+        .financing-section .section-subtitle {
+            color: white;
+        }
+
+        .lender-card {
+            background: white;
+            color: var(--neutral-dark);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            height: 100%;
+        }
+
+        .lender-name {
+            color: var(--primary-color);
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .lender-tagline {
+            color: var(--secondary-color);
+            font-style: italic;
+            margin-bottom: 1.5rem;
+        }
+
+        .lender-features ul li {
+            padding: 0.25rem 0;
+            font-size: 0.9rem;
+        }
+
+        .team-section {
+            padding: 100px 0;
+            background: var(--neutral-light);
+        }
+
+        .team-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(1, 60, 97, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .team-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .team-image {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .team-image img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .team-info {
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .team-name {
+            color: var(--primary-color);
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .team-role {
+            color: var(--accent-color);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .team-contact p {
+            color: var(--neutral-dark);
+            font-size: 0.9rem;
+        }
+
+        .casly-logo {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <!-- Updated navbar brand with provided logo -->
+            <a class="navbar-brand font-display" href="#home">
+                <img src="https://images.squarespace-cdn.com/content/v1/681e59c84c0cf9761b6db919/a4a86910-7378-4cab-8754-06d82467e00b/1000008915.png?format=1500w"
+                    alt="Cassie's Landing" height="40">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#homes">Our Homes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#floor-plans">Floor Plans</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#neighborhood">Neighborhood</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#financing">Financing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="#contact" class="btn btn-outline-light">Schedule Tour</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section - 2 Column Layout -->
+    <section id="home" class="hero-section">
+        <div class="container-fluid h-100">
+            <div class="row h-100 align-items-center hero-content">
+                <!-- Left Column - Content -->
+                <div class="col-lg-6">
+                    <div class="hero-text animate-fade-in-up">
+                        <h1 class="hero-title font-display">Welcome to Cassie's Landing</h1>
+                        <h2 class="hero-subtitle animate-fade-in-up animate-delay-1">Luxury Townhomes in Bothell, WA
+                        </h2>
+                        <p class="hero-description animate-fade-in-up animate-delay-2">
+                            Discover the perfect blend of modern luxury and Pacific Northwest charm. Our 10 new
+                            construction townhomes offer sophisticated living with premium finishes, spacious layouts,
+                            and an unbeatable location in beautiful Bothell.
+                        </p>
+                        <div class="d-flex flex-wrap gap-3 animate-fade-in-up animate-delay-3">
+                            <a href="#homes" class="btn btn-primary btn-lg">Explore Homes</a>
+                            <a href="#contact" class="btn btn-secondary btn-lg">Schedule Tour</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column - Video -->
+                <div class="col-lg-6">
+                    <div class="hero-video animate-fade-in-up animate-delay-2">
+                        <div class="vimeo-wrapper">
+                            <iframe
+                                src="https://player.vimeo.com/video/1092291353?autoplay=1&loop=1&muted=1&background=1&controls=0"
+                                frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <h2 class="section-title font-display">Why Choose Cassie's Landing</h2>
+            <p class="section-subtitle">Experience luxury living at its finest</p>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-house-door"></i>
+                        </div>
+                        <h3 class="feature-title">Luxury Townhomes</h3>
+                        <p class="feature-description">10 new construction luxury townhomes with modern amenities,
+                            high-end finishes, and thoughtful design throughout.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+                        <h3 class="feature-title">Prime Location</h3>
+                        <p class="feature-description">Nestled in peaceful Bothell with easy access to downtown Seattle,
+                            Bellevue, shopping, dining, and outdoor recreation.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-percent"></i>
+                        </div>
+                        <h3 class="feature-title">Special Financing</h3>
+                        <p class="feature-description">Ask about our 3-2-1 buydown options and preferred lender
+                            incentives to make your dream home more affordable.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Homes Section -->
+    <section id="homes" class="homes-section">
+        <div class="container">
+            <h2 class="section-title font-display">Our Luxury Homes</h2>
+            <p class="section-subtitle">Choose from three distinctive floor plans</p>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="home-card card h-100">
+                        <div class="position-relative">
+                            <img src="https://images.squarespace-cdn.com/content/v1/681e59c84c0cf9761b6db919/1748622113652-AKGEJABYQZ03W65IXREP/Web_04.jpg"
+                                class="card-img-top" alt="The Madison">
+                            <div class="badge position-absolute top-0 end-0 m-3">Available</div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="home-title">The Madison</h3>
+                            <p class="home-specs">3 Bed | 2.5 Bath | 1,850 sq ft</p>
+                            <p class="mb-3">Spacious open-concept living with modern finishes and premium appliances.
+                            </p>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Hardwood
+                                    floors</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Stainless
+                                    steel appliances</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Private patio
+                                </li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="home-price">From $799,000</div>
+                                <a href="#contact" class="btn btn-primary">Schedule Tour</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="home-card card h-100">
+                        <div class="position-relative">
+                            <img src="https://images.squarespace-cdn.com/content/v1/681e59c84c0cf9761b6db919/1748622124260-74KK7I4NBLB08VGKOPR5/Web_09.jpg"
+                                class="card-img-top" alt="The Everett">
+                            <div class="badge position-absolute top-0 end-0 m-3">Available</div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="home-title">The Everett</h3>
+                            <p class="home-specs">4 Bed | 3.5 Bath | 2,150 sq ft</p>
+                            <p class="mb-3">Luxurious townhome with rooftop deck and stunning views.</p>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Rooftop deck
+                                </li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Chef's kitchen
+                                </li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>2-car garage
+                                </li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="home-price">From $899,000</div>
+                                <a href="#contact" class="btn btn-primary">Schedule Tour</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mx-auto">
+                    <div class="home-card card h-100">
+                        <div class="position-relative">
+                            <img src="https://images.squarespace-cdn.com/content/v1/681e59c84c0cf9761b6db919/1748622150096-NHSKE7MB0FOSG18H2GE6/Web_17.jpg"
+                                class="card-img-top" alt="The Bothell">
+                            <div class="badge bg-secondary position-absolute top-0 end-0 m-3">Coming Soon</div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="home-title">The Bothell</h3>
+                            <p class="home-specs">3 Bed | 3 Bath | 1,950 sq ft</p>
+                            <p class="mb-3">Modern townhome with smart home features and energy-efficient design.</p>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Smart home
+                                    ready</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Energy star
+                                    rated</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Private
+                                    balcony</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="home-price">From $849,000</div>
+                                <a href="#contact" class="btn btn-primary">Get Notified</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Added Floor Plans section after homes section -->
+    <!-- Floor Plans Section -->
+    <section id="floor-plans" class="floor-plans-section">
+        <div class="container">
+            <h2 class="section-title font-display">Floor Plans & Pricing</h2>
+            <p class="section-subtitle">Explore our thoughtfully designed layouts</p>
+
+            <div class="row g-4 mb-5">
+                <div class="col-lg-6">
+                    <div class="floor-plan-card">
+                        <img src="https://images.squarespace-cdn.com/content/v1/681e59c84c0cf9761b6db919/dde59c68-f4e6-484a-875a-952165b34439/PricingSheet09022025.jpg?format=2500w"
+                            alt="Pricing Sheet" class="img-fluid rounded-3 shadow-sm">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="floor-plan-card">
+                        <img src="https://images.squarespace-cdn.com/content/v1/681e59c84c0cf9761b6db919/24088432-aa6d-4f81-ab90-dfd14b075e39/Combined-FINAL-Buildingnumbers-WEB-09092025.png?format=2500w"
+                            alt="Building Numbers and Floor Plans" class="img-fluid rounded-3 shadow-sm">
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="interior-showcase">
+                        <img src="https://images.squarespace-cdn.com/content/v1/681e59c84c0cf9761b6db919/624d2865-662a-4432-8689-ca9ec5b0a636/Interior+ALL+UP.jpg?format=2500w"
+                            alt="Interior Design Showcase" class="img-fluid rounded-3 shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Updated neighborhood section with provided content and image -->
+    <!-- Neighborhood Section -->
+    <section id="neighborhood" class="neighborhood-section">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h2 class="section-title font-display text-start">Neighborhood Spotlight: Bothell</h2>
+                    <p class="lead mb-4">Experience the best of Pacific Northwest living in beautiful Bothell,
+                        Washington.</p>
+                    <p class="mb-4">Nestled between the beauty of the Sammamish River Valley and the energy of the
+                        Seattle metro area, Bothell combines small-town charm with easy access to top-tier shopping,
+                        dining, and outdoor recreation.</p>
+
+                    <div class="row g-3">
+                        <div class="col-12">
+                            <div class="neighborhood-feature">
+                                <div class="neighborhood-icon">
+                                    <i class="bi bi-shop"></i>
+                                </div>
+                                <div>
+                                    <h4 class="mb-1">Downtown Bothell</h4>
+                                    <p class="mb-0 text-muted">Boutique shopping, dining, and entertainment</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="neighborhood-feature">
+                                <div class="neighborhood-icon">
+                                    <i class="bi bi-tree"></i>
+                                </div>
+                                <div>
+                                    <h4 class="mb-1">Outdoor Recreation</h4>
+                                    <p class="mb-0 text-muted">Parks, trails, and natural beauty nearby</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="neighborhood-feature">
+                                <div class="neighborhood-icon">
+                                    <i class="bi bi-train-front"></i>
+                                </div>
+                                <div>
+                                    <h4 class="mb-1">Easy Commute</h4>
+                                    <p class="mb-0 text-muted">Quick access to I-405, SR-522, and Seattle</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="position-relative">
+                        <img src="https://images.squarespace-cdn.com/content/v1/681e59c84c0cf9761b6db919/4e35312c-b2d8-4604-9f5d-28d6f322d335/Screenshot+2025-05-30+at+8.20.13%E2%80%AFAM.png?format=1000w"
+                            alt="Bothell Neighborhood" class="img-fluid rounded-3 shadow-lg">
+                        <div class="position-absolute bottom-0 start-0 end-0 p-4 text-white"
+                            style="background: linear-gradient(transparent, rgba(1, 60, 97, 0.8)); border-radius: 0 0 1rem 1rem;">
+                            <h3 class="h4 mb-2">Bothell, WA</h3>
+                            <p class="mb-0">"One of the best places to live in Washington" - Niche.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Added amenities nearby section -->
+            <div class="amenities-section">
+                <h3 class="section-title font-display">Amenities Nearby</h3>
+                <div class="row g-4">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="amenity-category">
+                            <h5 class="amenity-title"><i class="bi bi-cup-hot me-2"></i>Dining</h5>
+                            <ul class="list-unstyled">
+                                <li>Amaro Bistro</li>
+                                <li>Beardslee Public House</li>
+                                <li>Russell's Restaurant & Loft</li>
+                                <li>Kro-bar</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="amenity-category">
+                            <h5 class="amenity-title"><i class="bi bi-bag me-2"></i>Shopping</h5>
+                            <ul class="list-unstyled">
+                                <li>Thrasher's Corner</li>
+                                <li>Mill Creek Town Center</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="amenity-category">
+                            <h5 class="amenity-title"><i class="bi bi-tree me-2"></i>Recreation</h5>
+                            <ul class="list-unstyled">
+                                <li>Blyth Park</li>
+                                <li>Centennial Park</li>
+                                <li>North Creek Park</li>
+                                <li>The Park at Bothell Landing</li>
+                                <li>The Ridge Activity Center</li>
+                                <li>Tambark Off-Leash Dog Park</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="amenity-category">
+                            <h5 class="amenity-title"><i class="bi bi-building me-2"></i>Services</h5>
+                            <ul class="list-unstyled">
+                                <li>Bothell Library</li>
+                                <li>Hindu Temple & Cultural Center</li>
+                                <li>University of Washington Bothell Campus</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Added financing section with preferred lenders -->
+    <!-- Financing Section -->
+    <section id="financing" class="financing-section">
+        <div class="container">
+            <h2 class="section-title font-display">New Home Purchase Financing</h2>
+            <p class="section-subtitle">Explore financing options with our preferred lenders</p>
+
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <img src="https://images.squarespace-cdn.com/content/v1/681e59c84c0cf9761b6db919/c51a8f36-775c-461c-9456-2a3e74a670fe/Financing+chartv2a.jpg?format=2500w"
+                        alt="Financing Chart" class="img-fluid rounded-3 shadow-sm">
+                </div>
+            </div>
+
+            <h3 class="text-center mb-5 font-display">Preferred Lenders</h3>
+
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="lender-card">
+                        <div class="lender-header">
+                            <h4 class="lender-name">Guild Mortgage</h4>
+                            <p class="lender-tagline">As your premier lender, Guild Mortgage offers you the right tools
+                                to purchase your dream home.</p>
+                        </div>
+                        <div class="lender-features">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <ul class="list-unstyled">
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Same Day Approvals
+                                        </li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Underwriting
+                                            Approval to Waive Financing</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Average 10-Day
+                                            Close</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Guaranteed Earnest
+                                            Money</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Appraisal Panel
+                                        </li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Complimentary Rate
+                                            Float Down</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>In-house Bridge
+                                            Financing</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <ul class="list-unstyled">
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Conventional,
+                                            Jumbo, FHA, VA, USDA, NON QM Financing</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Minimal to Zero
+                                            Down Payment Options</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Temporary and
+                                            Permanent Rate Buy Downs</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>First-time
+                                            Homebuyer Programs</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>No Overlays/Extra
+                                            Requirements</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>No Cost Refinances
+                                        </li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Available Nights
+                                            and Weekends</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Closing Cost
+                                            Credits</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="text-center mt-4">
+                            <a href="#contact" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="lender-card">
+                        <div class="lender-header">
+                            <h4 class="lender-name">US Bank</h4>
+                            <p class="lender-tagline">Buying your home with U.S. Bank makes it an exciting moment of
+                                your life minus the stress.</p>
+                        </div>
+                        <div class="lender-features">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <ul class="list-unstyled">
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Leader in Financial
+                                            Services, a Recognized Brand</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Named one of the
+                                            World's Most Ethical Companies</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Preferred
+                                            builder-centric teams</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Variety of loan
+                                            programs with competitive rates</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Fixed/ARM, Jumbo
+                                            with 10% down</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>FHA/VA/USDA,
+                                            Interest Only options</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <ul class="list-unstyled">
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Temporary rate
+                                            buydown options</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Relationship-based
+                                            pricing discount up to 0.625%</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Extended rate lock
+                                            with float-down option</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>American Dream Down
+                                            Payment Assistance Program (up to $10K)</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Up to $1,000 in
+                                            closing cost credit</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Quick closings and
+                                            underwritten pre-approvals</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="text-center mt-4">
+                            <a href="#contact" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Added Foundation First Group team section before contact -->
+    <!-- Team Section -->
+    <section id="team" class="team-section">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-4 text-center mb-4 mb-lg-0">
+                    <img src="https://images.squarespace-cdn.com/content/v1/681e59c84c0cf9761b6db919/4781aaf6-9cab-4212-8872-a1e83ab1de62/202503_Foundation+First+Group_Logo_Compassify_AZ_FF_Logo_Horiz_Black.png?format=1500w"
+                        alt="Foundation First Group" class="img-fluid mb-4" style="max-height: 80px;">
+                </div>
+                <div class="col-lg-8">
+                    <h2 class="section-title font-display text-start">Foundation First Group</h2>
+                    <p class="lead">Foundation First Group is a trusted real estate team serving the Seattle metro area,
+                        known for strategic guidance, skilled negotiation, and expert marketing.</p>
+                    <p>With diverse business experience, they help buyers win in competitive markets and position
+                        listings for maximum exposure. Whether you're a first-time buyer or seasoned investor,
+                        Foundation First Group delivers results. Their client-first approach ensures every transaction
+                        is handled with integrity, precision, and care. Backed by years of success across all property
+                        types, they bring confidence and clarity to every step of the process.</p>
+                </div>
+            </div>
+
+            <h3 class="text-center mb-5 font-display">Meet Our Founders</h3>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-5 col-md-6">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="https://images.squarespace-cdn.com/content/v1/681e59c84c0cf9761b6db919/c9380417-bc91-4092-81c8-d4b5caab141e/julian.jpg?format=750w"
+                                alt="Julian Flunder" class="img-fluid">
+                        </div>
+                        <div class="team-info">
+                            <h4 class="team-name">Julian Flunder</h4>
+                            <p class="team-role">Founder</p>
+                            <div class="team-contact">
+                                <p class="mb-1"><i class="bi bi-telephone-fill me-2"></i>425.299.5858</p>
+                                <p class="mb-0"><i class="bi bi-envelope-fill me-2"></i>julian.flunder@compass.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 col-md-6">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="https://images.squarespace-cdn.com/content/v1/681e59c84c0cf9761b6db919/2f6474a3-5640-4e47-8699-117c8f6ec8d3/Foote+Headshot.jpg?format=750w"
+                                alt="Colin Foote" class="img-fluid">
+                        </div>
+                        <div class="team-info">
+                            <h4 class="team-name">Colin Foote</h4>
+                            <p class="team-role">Founder</p>
+                            <div class="team-contact">
+                                <p class="mb-1"><i class="bi bi-telephone-fill me-2"></i>907.378.9236</p>
+                                <p class="mb-0"><i class="bi bi-envelope-fill me-2"></i>colin.foote@compass.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title font-display">Contact us to learn more about Cassies Landing</h2>
+            <p class="section-subtitle">Sign up below to receive the most up to date information</p>
+
+            <div class="row g-5">
+                <div class="col-lg-6">
+                    <div class="contact-info">
+                        <h3 class="h2 mb-4 font-display">Get in Touch</h3>
+                        <p class="mb-4">Fill out the form and our team will contact you to schedule a private showing or
+                            answer any questions you may have.</p>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="bi bi-geo-alt-fill"></i>
+                            </div>
+                            <div>
+                                <h5 class="mb-1">Visit Us</h5>
+                                <p class="mb-0">19722 Filbert Drive, Bothell, WA 98012</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="bi bi-telephone-fill"></i>
+                            </div>
+                            <div>
+                                <h5 class="mb-1">Call Us</h5>
+                                <p class="mb-0">(425) 555-0123</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="bi bi-envelope-fill"></i>
+                            </div>
+                            <div>
+                                <h5 class="mb-1">Email Us</h5>
+                                <a class="mb-0 text-white text-decoration-none "
+                                    href="mailto:info@cassieslanding.com">info@cassieslanding.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="bg-white p-4 rounded-3 shadow-sm">
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="firstName" class="form-label">First Name*</label>
+                                    <input type="text" class="form-control" id="firstName" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="lastName" class="form-label">Last Name*</label>
+                                    <input type="text" class="form-control" id="lastName" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="email" class="form-label">Email*</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="phone" class="form-label">Phone*</label>
+                                    <input type="tel" class="form-control" id="phone" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="homeType" class="form-label">I'm interested in</label>
+                                    <select class="form-control" id="homeType">
+                                        <option selected>Select a home type</option>
+                                        <option>The Madison - 3 Bed, 2.5 Bath</option>
+                                        <option>The Everett - 4 Bed, 3.5 Bath</option>
+                                        <option>The Bothell - 3 Bed, 3 Bath</option>
+                                        <option>Not sure yet - Just browsing</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea class="form-control" id="message" rows="4"></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="privacyPolicy" required>
+                                        <label class="form-check-label small" for="privacyPolicy">
+                                            I agree to the Privacy Policy and consent to be contacted by Cassie's
+                                            Landing.
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary w-100 btn-lg">Send Message</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Updated footer with Casly Homes logo -->
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h3 class="font-display mb-3">Cassie's Landing</h3>
+                    <p class="mb-4">Luxury townhomes in the heart of Bothell, Washington. Experience modern living with
+                        exceptional design and amenities.</p>
+                    <div class="casly-logo mb-4">
+                        <img src="https://images.squarespace-cdn.com/content/v1/681e59c84c0cf9761b6db919/2b575782-94ad-4f9c-a301-a35d929748a7/CaslyHomesLogoWhite+%281%29.png?format=750w"
+                            alt="Casly Homes" style="max-height: 60px;">
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                        <a href="#"><i class="bi bi-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="footer-title">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home">Home</a></li>
+                        <li class="mb-2"><a href="#homes">Our Homes</a></li>
+                        <li class="mb-2"><a href="#neighborhood">Neighborhood</a></li>
+                        <li class="mb-2"><a href="#gallery">Gallery</a></li>
+                        <li class="mb-2"><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h5 class="footer-title">Contact Info</h5>
+                    <address>
+                        <p class="mb-2"><i class="bi bi-geo-alt-fill me-2"></i>19722 Filbert Drive, Bothell, WA 98012
+                        </p>
+                        <p class="mb-2"><i class="bi bi-telephone-fill me-2"></i>(425) 555-0123</p>
+                        <p class="mb-0"><i class="bi bi-envelope-fill me-2"></i> <a
+                                class="mb-0 text-white text-decoration-none "
+                                href="mailto:info@cassieslanding.com">info@cassieslanding.com</a>
+                        </p>
+                    </address>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h5 class="footer-title">Newsletter</h5>
+                    <p class="mb-3">Subscribe to get updates on new listings and community news.</p>
+                    <form>
+                        <div class="input-group mb-3">
+                            <input type="email" class="form-control" placeholder="Your email">
+                            <button class="btn btn-primary" type="button">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <hr class="my-4" style="border-color: rgba(255,255,255,0.1);">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0 small">&copy; 2024 Cassie's Landing. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0 small">
+                        <a href="#" class="me-3">Privacy Policy</a>
+                        <a href="#">Terms of Use</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    const navbarHeight = document.querySelector('.navbar').offsetHeight;
+                    const elementPosition = targetElement.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - navbarHeight;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Navbar scroll effect
+        const navbar = document.querySelector('.navbar');
+        window.addEventListener('scroll', function () {
+            if (window.scrollY > 50) {
+                navbar.style.background = 'linear-gradient(135deg, rgba(1, 60, 97, 0.95), rgba(1, 60, 97, 0.9))';
+                navbar.style.backdropFilter = 'blur(15px)';
+            } else {
+                navbar.style.background = 'linear-gradient(135deg, var(--primary-color), rgba(1, 60, 97, 0.9))';
+                navbar.style.backdropFilter = 'blur(10px)';
+            }
+        });
+
+        // Animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function (entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all sections for animation
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(30px)';
+            section.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+            observer.observe(section);
+        });
+    </script>
+</body>
+
+</html>
