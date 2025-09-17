@@ -141,8 +141,17 @@
             z-index: 2;
         }
 
-        .hero-text {
-            padding-right: 2rem;
+        /* Added styles for centered logo */
+        .hero-logo {
+            text-align: center;
+        }
+
+        .hero-logo img {
+            transition: transform 0.3s ease;
+        }
+
+        .hero-logo img:hover {
+            transform: scale(1.05);
         }
 
         .hero-title {
@@ -169,7 +178,7 @@
 
         .hero-video {
             position: relative;
-            height: 60vh;
+            height: 40vh;
             overflow: hidden;
             border-radius: 10px 0 0 10px;
             box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
@@ -637,8 +646,8 @@
             
             .hero-video {
                 height: 50vh;
-                border-radius: 15px;
-                margin-top: 2rem;
+                border-radius: 1px;
+                margin-top: 0.5rem;
             }
             
             .hero-text {
@@ -917,7 +926,7 @@
         <div class="container-fluid h-100">
             <div class="row h-100 align-items-center hero-content">
                 <!-- Left Column - Content -->
-                <div class="col-lg-6">
+                <div class="col-lg-5">
                     <div class="hero-text animate-fade-in-up">
                         <h1 class="hero-title font-display">Welcome to Cassie's Landing</h1>
                         <h2 class="hero-subtitle animate-fade-in-up animate-delay-1">Luxury Townhomes in Bothell, WA</h2>
@@ -931,8 +940,15 @@
                     </div>
                 </div>
                 
+                <!-- Added center column with logo -->
+                <div class="col-lg-3 d-flex justify-content-center align-items-center">
+                    <div class="hero-logo animate-fade-in-up animate-delay-1">
+                        <img src="https://images.squarespace-cdn.com/content/v1/681e59c84c0cf9761b6db919/a4a86910-7378-4cab-8754-06d82467e00b/1000008915.png?format=1500w" alt="Cassie's Landing Logo" class="img-fluid" style="max-height: 200px; filter: drop-shadow(0 10px 20px rgba(0,0,0,0.3));">
+                    </div>
+                </div>
+                
                 <!-- Right Column - Video -->
-                <div class="col-lg-6">
+                <div class="col-lg-4">
                     <div class="hero-video animate-fade-in-up animate-delay-2">
                         <div class="vimeo-wrapper">
                             <iframe 
